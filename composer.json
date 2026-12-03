@@ -1,7 +1,7 @@
 {
     "name": "mugoweb/mugo_oe_tools",
     "description": "Online Editor / TinyMCE plugins and customizations for eZ Publish.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "authors": [
         {
             "name": "Mugo Web",
@@ -15,6 +15,7 @@
         "eZ Publish"
     ],
     "extra": {
+        "exponential": { "status": "approved" },
         "ezpublish-legacy-extension-name": "mugo_oe_tools"
     }
 }
