@@ -1,6 +1,7 @@
 {
-    "name": "mugoweb/mugo_oe_tools",
-    "description": "Online Editor / TinyMCE plugins and customizations for eZ Publish.",
+    "name": "se7enxweb/mugo_oe_tools",
+    "description": "Adds Online Editor and TinyMCE plugins and customizations to Exponential.",
+    "license": "GPL-2.0-only",
     "type": "exponential-extension",
     "authors": [
         {
